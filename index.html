@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+    <link rel="stylesheet" href="./style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <title>Preview Card</title>
+
+    <style></style>
+  </head>
+  <body
+    class="bg-[var(--Cream)] flex flex-col md:flex-row justify-center items-center p-8 md:p-0 md:h-[100vh]"
+  >
+    <!-- Desktop image -->
+    <div
+      class="hidden md:block w-[300px] h-[400px] bg-[url('./images/image-product-desktop.jpg')] bg-top bg-cover bg-no-repeat"
+    ></div>
+
+    <!-- Mobile image -->
+    <div
+      class="md:hidden w-[300px] h-[300px] bg-[url('./images/image-product-mobile.jpg')] bg-center bg-cover bg-no-repeat"
+    ></div>
+
+    <div class="w-[300px] h-[400px] bg-white-500 bg-[white] px-8 py-4">
+      <p class="text-[var(--Grey)] font-[Montserrat] tracking-[6px] mb-4">
+        PERFUME
+      </p>
+      <p class="text-3xl font-[Fraunces] font-[600] leading-7 mb-4">
+        Gabrielle Essence Eau <br />
+        de Perfum
+      </p>
+      <p class="text-[var(--Grey)] text-md mb-4 font-[Montserrat]">
+        A floral, solar and voluptuous interpretation composed by Olivier Polge,
+        Perfumer-Creator for the House of CHANEL.
+      </p>
+
+      <div class="flex gap-14 items-center mb-4">
+        <p class="text-2xl text-[var(--Green-500)] font-[600]">$149.99</p>
+        <p class="text-[var(--Grey)]"><s>$169.99</s></p>
+      </div>
+
+      <button
+        class="bg-[var(--Green-500)] p-4 rounded-md w-full text-[white] font-[600] flex justify-center gap-4 items-center hover:bg-[var(--Green-700)] cursor-pointer"
+      >
+        <img src="./images/icon-cart.svg" class="w-4 h-4" alt="" />
+        Add to Cart
+      </button>
+    </div>
+  </body>
+</html>
